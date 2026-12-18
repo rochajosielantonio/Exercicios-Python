@@ -1,6 +1,6 @@
 nome = input('Digite o seu nome: ')
 print ('Prazer em te conhecer, ',nome,'!!')
 idade = input('Quantos anos você tem? ')
-print ('E você tem {} anos de idade.'.format(idade))
+print ('Ok, você tem {} anos de idade.'.format(idade))
 cidade = input('De onde você é? ')
-print ('Certo {}, então você tem {} anos de idade e mora em {}, Muito legal'.format(nome,idade,cidade))
+print ('Certo {}, então você tem {} anos de idade e mora em {}, Muito legal.'.format(nome,idade,cidade))
