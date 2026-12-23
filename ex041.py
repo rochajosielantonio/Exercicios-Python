@@ -8,7 +8,7 @@ elif idade <= 14:
     print(f'O atleta tem {idade} anos e ira participar da categoria INFANTIL.')
 elif idade <= 19:
     print(f'O atleta tem {idade} anos e ira participar da categoria JUNIOR.')
-elif idade == 20:
-    print(f'O atleta tem 20 anos e ira participar da categoria SENIOR.')
+elif idade <= 25:
+    print(f'O atleta tem {idade} anos e ira participar da categoria SENIOR.')
 else:
     print(f'O atleta tem {idade} anos e ira participar da categoria MASTER.')
